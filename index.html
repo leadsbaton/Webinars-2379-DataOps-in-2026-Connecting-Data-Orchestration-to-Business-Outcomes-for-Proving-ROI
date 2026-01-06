@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Combining AI and BI: Changes, Challenges,
+    and Opportunities in Data Analytics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white font-sans">
+
+  <!-- Navbar -->
+  <div id="navbar"></div>
+
+  <!-- Banner Images -->
+  <div class="max-w-5xl mx-auto mt-6">
+    <img src="assets/images/image53a.png" alt="Simpplr Banner" class="w-full">
+  </div>
+  <div class="max-w-5xl mx-auto mt-6">
+    <img src="assets/images/image53b.png" alt="Webinar Banner" class="w-full">
+  </div>
+
+  <!-- Title + Register -->
+  <div class="max-w-5xl mx-auto mt-12 text-center">
+    <h1 class="text-3xl md:text-4xl font-semibold text-gray-900 leading-snug mb-8">
+      Combining AI and BI: Changes, Challenges,
+      and Opportunities in Data Analytics
+    </h1>
+    <button id="registerBtn"
+      class="mb-12 bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded font-semibold shadow">
+      REGISTER NOW
+    </button>
+  </div>
+
+  <!-- Main Content -->
+  <div class="max-w-5xl mx-auto text-gray-800 space-y-4 px-4">
+    <p>
+      AI and BI are no longer separate conversations – they're converging into a more powerful
+      discipline that's redefining the analytics landscape. Enterprises that once relied on traditional
+      dashboards for descriptive reporting are now layering in AI to automate insights, uncover
+      patterns in massive datasets, and enable predictive and prescriptive decision-making.
+    </p>
+
+    <p>At the same time, the road to AI-augmented BI isn't without obstacles. Data quality and
+      governance are under increased scrutiny as AI models magnify the impact of flawed inputs.
+      Integration between legacy BI platforms and new AI capabilities poses architectural
+      challenges. And as automation takes hold, organizations must rethink workforce skills,
+      analytical processes, and decision-making structures.
+    </p>
+
+    <p>To unpack the changes, challenges and opportunities, DBTA is hosting a special roundtable
+      webinar on December 18th that will dive into:</p>
+
+    <ul class="list-disc list-inside space-y-2">
+      <li>The State of AI + BI: Where the technologies overlap, and where they diverge</li>
+      <li>Key Challenges Ahead: From data quality and integration to workforce readiness</li>
+      <li>Opportunities in Analytics: Smarter forecasting, automation, and decision-making at scale</li>
+      <li>What's Next: Predictions from the experts shaping the industry</li>
+    </ul>
+
+
+    <p class="font-semibold"> Reserve your seat today!</p>
+
+
+    <p>
+      <span id="registerText" class="text-red-600 font-bold cursor-pointer hover:underline">REGISTER NOW</span>
+      to attend the webinar <span class="font-semibold">Combining AI and BI: Changes, Challenges, and
+        Opportunities in Data Analytics.
+      </span>
+    </p>
+
+    <p>Don't miss this live event on <span class="font-semibold"> Thursday, December 18, 11 AM
+        PT / 2 PM ET. </span>
+    </p>
+
+
+  </div>
+
+  <!-- Footer -->
+  <div id="footer" class="mt-12"></div>
+
+  <!-- JS -->
+  <script>
+    // Load navbar and footer
+    fetch('navbar.html')
+      .then(res => res.text())
+      .then(data => document.getElementById('navbar').innerHTML = data);
+
+    fetch('footer.html')
+      .then(res => res.text())
+      .then(data => document.getElementById('footer').innerHTML = data);
+
+    // Register actions
+    function goRegister() {
+      window.open('register.html', '_blank');
+    }
+
+    document.getElementById('registerBtn').addEventListener('click', goRegister);
+    document.getElementById('registerText').addEventListener('click', goRegister);
+  </script>
+
+</body>
+
+</html>
